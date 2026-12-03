@@ -10,6 +10,6 @@ Cada dupla adiciona **um arquivo** em `receitas/` e **uma linha** no índice aba
 
 1. [Bolo de caneca](receitas/bolo-de-caneca.md)
 2. [Brownie](receitas/brownie-carlos.md)
-3. 
-4. 
+3. [Bolo Ninho](receitas/bolo-ninho.md)
+4. [Panqueca de Carne](receitas/panqueca-de-carne.md)
 5. 
